@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BritDrive UK Car Hire | Executive & Self-Drive Rentals</title>
+    <style>
+        :root {
+            --bg: #0c0f14;
+            --card: #151a22;
+            --text: #f3f5f8;
+            --muted: #a4b0c0;
+            --accent: #e5a93c;
+            --border: rgba(255, 255, 255, 0.1);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+        }
+
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 20;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 16px 6%;
+            background: rgba(12, 15, 20, 0.88);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .brand {
+            font-weight: 700;
+            font-size: 1.15rem;
+            letter-spacing: 0.4px;
+        }
+
+        .brand span {
+            color: var(--accent);
+        }
+
+        nav a {
+            color: var(--muted);
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 0.95rem;
+        }
+
+        nav a:hover {
+            color: var(--text);
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 20px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn-primary {
+            background: var(--accent);
+            color: #111;
+        }
+
+        .btn-outline {
+            border: 1px solid var(--border);
+            color: var(--text);
+            background: transparent;
+        }
+
+        .hero {
+            position: relative;
+            min-height: 76vh;
+            display: flex;
+            align-items: center;
+            padding: 64px 6%;
+            background:
+                linear-gradient(90deg, rgba(12, 15, 20, 0.92) 0%, rgba(12, 15, 20, 0.55) 60%, rgba(12, 15, 20, 0.25) 100%),
+                url("hero-uk-car.jpg") center/cover no-repeat;
+        }
+
+        .hero-content {
+            max-width: 620px;
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 6px 12px;
+            border-radius: 999px;
+            background: rgba(229, 169, 60, 0.16);
+            color: var(--accent);
+            font-size: 0.85rem;
+            margin-bottom: 16px;
+        }
+
+        h1 {
+            font-size: clamp(2.1rem, 4.5vw, 3.3rem);
+            line-height: 1.15;
+            margin-bottom: 14px;
+        }
+
+        .hero p {
+            color: var(--muted);
+            font-size: 1.05rem;
+            margin-bottom: 24px;
+        }
+
+        .hero-actions {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        section {
+            padding: 64px 6%;
+        }
+
+        h2 {
+            font-size: 1.8rem;
+            margin-bottom: 10px;
+        }
+
+        .sub {
+            color: var(--muted);
+            margin-bottom: 28px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 22px;
+        }
+
+        .price {
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: var(--accent);
+            margin: 10px 0;
+        }
+
+        .card ul {
+            list-style: none;
+            color: var(--muted);
+            font-size: 0.92rem;
+            margin-bottom: 18px;
+        }
+
+        .card li {
+            margin-bottom: 6px;
+        }
+
+        form {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 14px;
+            background: var(--card);
+            border: 1px solid var(--border);
+            padding: 24px;
+            border-radius: 14px;
+        }
+
+        input,
+        select {
+            width: 100%;
+            padding: 12px 14px;
+            border-radius: 8px;
+            border: 1px solid var(--border);
+            background: #0d1117;
+            color: var(--text);
+        }
+
+        footer {
+            border-top: 1px solid var(--border);
+            padding: 28px 6%;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 12px;
+            color: var(--muted);
+            font-size: 0.92rem;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="brand">Brit<span>Drive</span> UK</div>
+        <nav>
+            <a href="#fleet">Fleet</a>
+            <a href="#quote">Instant Quote</a>
+            <a href="tel:+923421237032">Call</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <div class="badge">London • Heathrow • Manchester • Birmingham</div>
+            <h1>Reliable UK Car Hire & Chauffeur Service</h1>
+            <p>Transparent daily and weekly GBP pricing, comprehensive insurance options, and fast airport pickups.</p>
+            <div class="hero-actions">
+                <a class="btn btn-primary" href="#quote">Get Instant Quote</a>
+                <a class="btn btn-outline" id="waTop" href="https://wa.me/923000000000" target="_blank"
+                    rel="noopener">WhatsApp Booking</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="fleet">
+        <h2>Popular Fleet</h2>
+        <p class="sub">Sample GBP rates — adjust deposit and mileage rules as needed.</p>
+        <div class="grid">
+            <div class="card">
+                <h3>Economy Hatchback</h3>
+                <div class="price">£38 / day</div>
+                <ul>
+                    <li>• Automatic or Manual</li>
+                    <li>• 5 seats, city-friendly</li>
+                    <li>• Refundable £250 deposit</li>
+                </ul>
+                <a class="btn btn-outline" href="#quote">Select Car</a>
+            </div>
+            <div class="card">
+                <h3>Executive Saloon</h3>
+                <div class="price">£85 / day</div>
+                <ul>
+                    <li>• Airport meet & greet</li>
+                    <li>• Leather interior, business ready</li>
+                    <li>• Refundable £500 deposit</li>
+                </ul>
+                <a class="btn btn-outline" href="#quote">Select Car</a>
+            </div>
+            <div class="card">
+                <h3>7-Seater MPV / Van</h3>
+                <div class="price">£74 / day</div>
+                <ul>
+                    <li>• Family & luggage space</li>
+                    <li>• UK-wide travel permitted</li>
+                    <li>• Refundable £400 deposit</li>
+                </ul>
+                <a class="btn btn-outline" href="#quote">Select Car</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="quote">
+        <h2>Instant Quote & Enquiry</h2>
+        <p class="sub">Submit pickup details to send a pre-filled WhatsApp booking request.</p>
+        <form id="quoteForm">
+            <input type="text" id="pickup" placeholder="Pickup Location (e.g. Heathrow T5)" required />
+            <select id="vehicle">
+                <option value="Economy Hatchback (£38/day)">Economy Hatchback</option>
+                <option value="Executive Saloon (£85/day)">Executive Saloon</option>
+                <option value="7-Seater MPV (£74/day)">7-Seater MPV</option>
+            </select>
+            <input type="date" id="pickupDate" required />
+            <input type="number" id="days" min="1" value="3" placeholder="Days" required />
+            <button class="btn btn-primary" type="submit">Send on WhatsApp</button>
+        </form>
+    </section>
+
+    <footer>
+        <div>BritDrive UK Car Hire • Demo Concept by Shafiq Web</div>
+        <div>
+            <a href="tel:+923421237032" style="color:var(--text);text-decoration:none;">+92342 1237032</a>
+        </div>
+    </footer>
+
+    <script>
+        const PHONE = "923421237032";
+        // Apna country-code wala WhatsApp number// yahan dalen
+        document.getElementById("waTop").href = `https://wa.me/${PHONE}?text=${encodeURIComponent("Hi, I need a UK Car Hire quote.")}`;
+
+        document.getElementById("quoteForm").addEventListener("submit", (e) => {
+            e.preventDefault();
+            const pickup = document.getElementById("pickup").value.trim();
+            const vehicle = document.getElementById("vehicle").value;
+            const date = document.getElementById("pickupDate").value;
+            const days = document.getElementById("days").value;
+            const msg = `UK Car Hire Enquiry:\nVehicle: ${vehicle}\nPickup: ${pickup}\nDate: ${date}\nDuration: ${days} day(s)`;
+            window.open(`https://wa.me/${PHONE}?text=${encodeURIComponent(msg)}`, "_blank", "noopener");
+        });
+    </script>
+</body>
+
+</html>
